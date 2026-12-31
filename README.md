@@ -135,3 +135,23 @@ Make sure the database is running and the required dependencies are available be
 ## License
 
 No license has been specified yet. Add a license if you want to define how others may use, modify, and distribute this project.
+
+## 📸 Application Screenshots
+
+### Login Page
+![Login Page](Screenshots/login.phg.png)
+
+### Dashboard
+![Dashboard](Screenshots/Dashboard.png.png)
+
+### Book Management
+![Book Management](Screenshots/books.png.png)
+
+### Member Management
+![Member Management](Screenshots/members.png.png)
+
+### Issue Book
+![Issue Book](Screenshots/issue-book.png.png)
+
+### Return Book
+![Return Book](Screenshots/return-book.png.png)
